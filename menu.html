@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu – Sei Sapi Ngana</title>
+  <meta name="description" content="Katalog menu nasi kotak Sei Sapi Ngana dengan varian sambal black pepper, matah, balado, dan cabai hijau.">
+  <link rel="icon" href="assets/logo/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="menu">
+  <a class="lewati" href="#isi">Lewati ke konten</a>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="isi">
+    <section class="page-hero page-hero--centered" aria-labelledby="judul-hero-menu">
+      <div class="container page-hero-inner" data-reveal>
+        <!-- <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Beranda</a>
+          <span aria-hidden="true">/</span>
+          <span>Menu</span>
+        </nav> -->
+        <span class="eyebrow eyebrow-terang eyebrow-tengah">Katalog Produk Resmi</span>
+        <h1 id="judul-hero-menu">Menu Nasi Kotak <em>Sei Sapi Ngana</em></h1>
+        <p class="page-hero-lead">Setiap paket nasi kotak berisi nasi putih, tumis daun singkong, dan daging se'i sapi. Pilih varian sambal favorit Anda, tinjau detail sajian, lalu pesan langsung lewat WhatsApp.</p>
+        <div class="page-hero-tags" aria-label="Varian sambal tersedia">
+          <span class="hero-pill">Sambal Black Pepper</span>
+          <span class="hero-pill">Sambal Matah</span>
+          <span class="hero-pill">Sambal Balado</span>
+          <span class="hero-pill">Sambal Cabai Hijau</span>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="judul-katalog">
+      <div class="container">
+        <div class="judul-seksi tengah" data-reveal>
+          <span class="eyebrow">Katalog Nasi Kotak</span>
+          <h2 id="judul-katalog">Pilihan Menu &amp; Varian Sambal</h2>
+          <p>Pilih varian sambal sesuai selera Anda, periksa komposisi paket melalui tombol detail, dan kirim pesanan langsung via WhatsApp.</p>
+        </div>
+        <div class="grid-menu" id="daftar-menu" data-detail="ya"></div>
+      </div>
+    </section>
+
+    <section class="section-putih" aria-labelledby="judul-sambal">
+      <div class="container">
+        <div class="judul-seksi tengah" data-reveal>
+          <span class="eyebrow">Karakter Rasa</span>
+          <h2 id="judul-sambal">Mengenal Empat Varian Sambal Kami</h2>
+          <p>Empat racikan sambal untuk melengkapi daging se'i sapi dan tumis daun singkong dalam setiap kotak.</p>
+        </div>
+        <div class="tiga" data-stagger="90">
+          <article class="kartu">
+            <span class="chip">Gurih Berempah</span>
+            <h3>Black Pepper</h3>
+            <p>Perpaduan saus black pepper yang gurih dan pedas hangat, menyatu dengan daging se'i sapi dan tumis daun singkong.</p>
+          </article>
+          <article class="kartu">
+            <span class="chip">Segar Aromatik</span>
+            <h3>Matah</h3>
+            <p>Sambal matah dengan karakter rasa segar dan aromatik bagi pencinta pedas yang ringan.</p>
+          </article>
+          <article class="kartu">
+            <span class="chip">Pedas Manis</span>
+            <h3>Balado</h3>
+            <p>Sambal balado bercita rasa pedas manis khas rumahan yang pas disantap dengan nasi putih hangat.</p>
+          </article>
+          <article class="kartu">
+  <span class="chip">Segar Pedas</span>
+  <h3>Cabai Hijau</h3>
+  <p>Sambal cabai hijau yang segar dan pedas, cocok dipadukan dengan daging se'i sapi.</p>
+</article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" aria-labelledby="judul-menu-catering">
+      <div class="container">
+        <div class="catering" data-reveal>
+          <div>
+            <span class="eyebrow">Galeri &amp; Acara</span>
+            <h2 id="judul-menu-catering">Ingin melihat dokumentasi sajian atau memesan untuk acara?</h2>
+            <p>Kunjungi halaman galeri untuk melihat potret kemasan serta dokumentasi usaha, atau hubungi WhatsApp untuk mendiskusikan pesanan dalam jumlah banyak.</p>
+          </div>
+          <div class="catering-panel">
+            <h3>Tindakan Cepat</h3>
+            <p>Jelajahi dokumentasi visual Sei Sapi Ngana atau kirim pesan WhatsApp langsung ke pemilik usaha.</p>
+            <div class="aksi">
+              <a class="btn btn-maroon" href="galeri.html">Lihat Galeri Usaha</a>
+              <a class="btn btn-wa" data-wa-catering href="#">Pesan Acara via WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <dialog id="modal-detail" aria-labelledby="modal-judul">
+      <button type="button" class="modal-tutup" aria-label="Tutup detail menu">&times;</button>
+      <div class="modal-isi"></div>
+    </dialog>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lokasi & Kontak – Sei Sapi Ngana</title>
+  <meta name="description" content="Alamat usaha, peta Google Maps, nomor WhatsApp, dan akun Instagram resmi Sei Sapi Ngana di Mustika Jaya, Kota Bekasi.">
+  <link rel="icon" href="assets/logo/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="lokasi">
+  <a class="lewati" href="#isi">Lewati ke konten</a>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="isi">
+    <div class="page-hero">
+      <div class="container" data-reveal>
+        <!-- <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Beranda</a>
+          <span aria-hidden="true">/</span>
+          <span>Lokasi & Kontak</span>
+        </nav> -->
+        <h1>Lokasi & Kontak</h1>
+        <p>Temukan lokasi usaha Sei Sapi Ngana melalui Google Maps atau hubungi kami langsung lewat WhatsApp, Instagram, dan email.</p>
+      </div>
+    </div>
+
+    <section aria-labelledby="judul-lokasi">
+      <div class="container">
+        <div class="lokasi-grid">
+          <div class="peta-card" data-reveal>
+            <div class="peta-header">
+              <span>Peta Lokasi Usaha · Mustika Jaya, Kota Bekasi</span>
+              <a data-peta href="#">Buka Peta Penuh</a>
+            </div>
+            <iframe id="peta" class="peta" title="Peta lokasi Sei Sapi Ngana di Google Maps" loading="eager" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+
+          <aside class="kartu info" data-reveal style="--reveal-delay: 100ms" aria-labelledby="judul-lokasi">
+            <span class="eyebrow">Informasi Resmi</span>
+            <h2 id="judul-lokasi">Detail Usaha & Kontak</h2>
+            <dl class="info-list">
+              <div class="info-row">
+                <dt>Alamat Usaha</dt>
+                <dd>
+                  <span data-alamat></span>
+                  <div>
+                    <button type="button" class="btn-salin" data-salin-alamat>Salin Alamat</button>
+                  </div>
+                </dd>
+              </div>
+              <div class="info-row">
+                <dt>WhatsApp Pemesanan</dt>
+                <dd data-nomor></dd>
+              </div>
+              <div class="info-row">
+                <dt>Instagram</dt>
+                <dd><a data-ig href="#">@seisapingana</a></dd>
+              </div>
+              <div class="info-row">
+                <dt>Email</dt>
+                <dd><a data-email href="#"></a></dd>
+              </div>
+            </dl>
+            <div class="aksi">
+              <a class="btn btn-maroon" data-peta href="#">Buka di Google Maps</a>
+              <a class="btn btn-wa" data-wa href="#">Pesan via WhatsApp</a>
+              <a class="btn btn-ig" data-ig href="#">Kunjungi Instagram</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-putih" aria-labelledby="judul-panduan-kontak">
+      <div class="container">
+        <div class="judul-seksi" data-reveal>
+          <span class="eyebrow">Panduan Singkat</span>
+          <h2 id="judul-panduan-kontak">Cara Menghubungi & Memesan</h2>
+          <p>Pilih jalur komunikasi yang paling nyaman bagi Anda untuk memesan langsung atau menanyakan lokasi usaha.</p>
+        </div>
+        <div class="tiga" data-stagger="90">
+          <article class="kartu">
+            <span class="chip">01 · WhatsApp</span>
+            <h3>Pesan Langsung</h3>
+            <p>Gunakan tombol "Pesan via WhatsApp" di halaman ini atau pilih menu terlebih dahulu agar pesan otomatis terisi nama menu dan varian sambal.</p>
+          </article>
+          <article class="kartu">
+            <span class="chip">02 · Google Maps</span>
+            <h3>Petunjuk Arah</h3>
+            <p>Tekan "Buka di Google Maps" untuk melihat rute tercepat menuju lokasi Sei Sapi Ngana di Padurenan, Mustika Jaya.</p>
+          </article>
+          <article class="kartu">
+            <span class="chip">03 · Instagram</span>
+            <h3>Pembaruan & Bazar</h3>
+            <p>Kunjungi akun resmi @seisapingana untuk melihat pembaruan aktivitas usaha termasuk jadwal bazar Car Free Day.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

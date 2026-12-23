@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galeri – Sei Sapi Ngana</title>
+  <meta name="description" content="Galeri Sei Sapi Ngana — dokumentasi visual sajian nasi kotak, detail kemasan, serta jejak kegiatan usaha.">
+  <link rel="icon" href="assets/logo/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="galeri">
+  <a class="lewati" href="#isi">Lewati ke konten</a>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="isi">
+    <!-- 1. Hero Galeri -->
+    <section class="page-hero page-hero--centered" aria-labelledby="judul-hero-galeri">
+      <div class="container page-hero-inner" data-reveal>
+        <!-- <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Beranda</a>
+          <span aria-hidden="true">/</span>
+          <span>Galeri</span>
+        </nav> -->
+        <span class="eyebrow eyebrow-terang eyebrow-tengah">Dokumentasi Visual Usaha</span>
+        <h1 id="judul-hero-galeri">Galeri Sei Sapi Ngana — <em>Cerita di Balik Setiap Sajian</em></h1>
+        <p class="page-hero-lead">Potret sajian nasi kotak, detail kemasan kraft berlabel resmi, serta jejak dokumentasi aktivitas usaha Sei Sapi Ngana dari waktu ke waktu.</p>
+      </div>
+    </section>
+
+    <!-- 2. Featured Documentation -->
+    <section class="section-putih" aria-labelledby="judul-sorotan">
+      <div class="container">
+        <div class="judul-seksi tengah" data-reveal>
+          <span class="eyebrow">Sorotan Visual</span>
+          <h2 id="judul-sorotan">Kemasan Praktis, Sajian Terjaga</h2>
+          <p>Sekilas potret bagaimana setiap porsi daging se'i sapi, tumis daun singkong, dan kemasan disiapkan untuk pelanggan.</p>
+        </div>
+        <div id="galeri-featured" class="galeri-featured"></div>
+      </div>
+    </section>
+
+    <!-- 3. Gallery Grid -->
+    <section aria-labelledby="judul-galeri">
+      <div class="container">
+        <div class="judul-seksi tengah" data-reveal>
+          <span class="eyebrow">Arsip Dokumentasi</span>
+          <h2 id="judul-galeri">Sajian Produk &amp; Jejak Usaha</h2>
+          <p>Rangkuman visual dari ragam sajian nasi kotak, materi bazar, serta ruang dokumentasi kegiatan usaha yang terus bertumbuh.</p>
+        </div>
+
+        <div class="galeri-track-wrap">
+          <div id="grid-galeri" class="galeri-editorial-grid" aria-live="polite"></div>
+        </div>
+
+        <div class="galeri-swipe-hint" aria-hidden="true">
+          <div id="galeri-dots" class="galeri-dots"></div>
+          <span class="galeri-swipe-label">
+            Geser untuk melihat foto lainnya
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CTA -->
+    <section class="cta" aria-labelledby="judul-cta-galeri">
+      <div class="container cta-inner" data-reveal>
+        <span class="eyebrow eyebrow-terang eyebrow-tengah">Jelajahi Menu</span>
+        <h2 id="judul-cta-galeri">Ingin melihat pilihan menu nasi kotak kami?</h2>
+        <p>Telusuri empat varian sambal lengkap di halaman Menu atau hubungi kami langsung melalui WhatsApp untuk pemesanan.</p>
+        <div class="hero-aksi">
+          <a class="btn btn-terang" href="menu.html">Lihat Daftar Menu</a>
+          <a class="btn btn-wa" data-wa href="#">Pesan via WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <dialog id="modal-lightbox" class="lightbox-dialog" aria-labelledby="lightbox-caption">
+      <button type="button" class="modal-tutup" aria-label="Tutup pratinjau foto">&times;</button>
+      <div class="lightbox-body">
+        <div class="lightbox-img-wrap">
+          <img id="lightbox-img" alt="">
+        </div>
+        <div class="lightbox-footer">
+          <div>
+            <span id="lightbox-kicker" class="lightbox-kicker"></span>
+            <p id="lightbox-caption" class="lightbox-caption"></p>
+            <small id="lightbox-counter"></small>
+          </div>
+          <div class="lightbox-nav">
+            <button type="button" class="btn btn-garis-terang btn-kecil" data-lb-prev>Sebelumnya</button>
+            <button type="button" class="btn btn-garis-terang btn-kecil" data-lb-next>Berikutnya</button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
